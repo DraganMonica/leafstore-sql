@@ -1,0 +1,5 @@
+CREATE DATABASE LeafStore;
+GO
+
+USE LeafStore;
+GO
